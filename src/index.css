@@ -1,0 +1,35 @@
+/* 1) استدعاء الخط من Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&display=swap');
+/* 2) Tailwind */
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  font-family: "Marcellus", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.dark {
+  --color-background: #000;
+  --color-text: #fff;
+}
+
+.smooth {
+  @apply transition-all duration-500 ease-in-out;
+}
+
+.titleBorder {
+  @apply bg-[#013F89] dark:bg-[#1761B9]   rounded mb-5 transition-all duration-500 ease-in-out ;
+}
+
+.active{
+  background-color: #1761B9;
+  color: white;
+}
